@@ -1,1 +1,16 @@
-# .gitignore77
+node_modules
+dist
+dist-*
+.yarn
+.DS_Store
+yarn-error
+.claude
+
+tmp/*.zip
+tmp/inv-batch.json
+tmp/styled-components-id-mappings.*
+
+.direnv
+flake.nix
+flake.lock
+.envrc
